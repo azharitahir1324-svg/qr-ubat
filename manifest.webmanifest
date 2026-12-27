@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "QR Stock Locator",
+  "short_name": "QR Stock",
+  "description": "Scan kod QR pada kotak atau ubat untuk melihat isi, lokasi, stok dan tarikh luput.",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3f7000",
+  "theme_color": "#3f7000",
+  "icons": [
+    {"src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
