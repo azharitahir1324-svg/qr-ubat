@@ -33,13 +33,13 @@ input[type=text]{font:inherit;padding:9px 12px;border:1px solid #8d8a7c;border-r
 .lot .lok{font-size:24px;font-weight:700;color:inherit;background:none;border:0;padding:0;text-align:left;text-decoration:underline;text-underline-offset:4px}.lot .tiada{font-size:16px;font-weight:400}.lot .q{font-size:20px;font-weight:700;text-align:right}.lot small{grid-column:1/-1;font-size:15px}.lot .dulu{font-weight:700}
 .lot .nm{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;text-align:left;text-decoration:underline;text-underline-offset:3px}
 .kira{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 20px}.kira div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.kira b{display:block;font-size:30px;line-height:1.1}
-#p4 h3{margin:22px 0 8px}#grid.kotak{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.kotak .lab svg{max-width:210px}.kotak .lab b{font-size:28px}.nom{width:84px;font:inherit;padding:9px;border:1px solid #8d8a7c;border-radius:6px}summary{cursor:pointer;font-weight:600;padding:12px 0}.nl{display:flex;gap:6px;align-items:center}
+#p4 h3{margin:22px 0 8px}summary{cursor:pointer;font-weight:600;padding:12px 0}
 dl{margin:14px 0 0}dl div{padding:9px 0;border-top:1px solid var(--line)}dt{color:var(--mute);font-size:14px}dd{margin:0;white-space:pre-line}
 #grid,.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-top:16px}
 .lab{background:#fff;border:1px dashed #8d8a7c;padding:12px;text-align:center;break-inside:avoid;overflow-wrap:anywhere}
 .lab svg{width:100%;max-width:150px;height:auto;display:block;margin:auto}.lab b{display:block;line-height:1.25;margin-top:6px}
 .drop{outline:4px dashed var(--blue);outline-offset:-10px}
-@media print{header,#bar,#ios,#warn,.np{display:none!important}body{background:#fff}main{padding:0;max-width:none}#grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:2mm;margin:0}.lab{padding:2mm 1mm;font-size:8pt;line-height:1.2}.lab svg{max-width:27mm}.lab b{margin-top:1mm}#grid.kotak{grid-template-columns:repeat(3,minmax(0,1fr))}.kotak .lab{padding:3mm;font-size:11pt}.kotak .lab svg{max-width:50mm}.kotak .lab b{font-size:22pt}@page{margin:8mm}}
+@media print{header,#bar,#ios,#warn,.np{display:none!important}body{background:#fff}main{padding:0;max-width:none}#grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:2mm;margin:0}.lab{padding:2mm 1mm;font-size:8pt;line-height:1.2}.lab svg{max-width:27mm}.lab b{margin-top:1mm}@page{margin:8mm}}
 .gr{max-width:260px}#p5 .med{color:var(--mute);font-size:14px;display:block}#p5 form input{font:inherit;padding:9px 12px;border:1px solid #8d8a7c;border-radius:6px}@media print{.gr{max-width:none;margin:0;grid-template-columns:repeat(5,minmax(0,1fr))}}#pintu{max-width:420px;margin:0 auto;padding:28px 20px}#pintu form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}#pintu h2{margin:0}#pintu label{display:block;margin:14px 0}#pintu input{display:block;width:100%;margin-top:4px;font:inherit;padding:9px 12px;border:1px solid #8d8a7c;border-radius:6px}#pintu button{width:100%;margin-top:14px}body.tutup main,body.tutup nav,body.tutup #warn,body.tutup #status{display:none!important}body.tutup:not(.pasang) #bar{display:none}</style></head><body>
 <header><h1>QR Stock Locator</h1><nav role="tablist"><button role="tab" id="t1" aria-selected="true">Scan</button><button role="tab" id="t4" aria-selected="false">Pantau</button><button role="tab" id="t2" aria-selected="false">Label QR</button><button role="tab" id="t5" aria-selected="false" hidden>Tambah ubat</button></nav></header>
 <div id="bar"><span id="status" role="status">Belum disambung dengan Excel.</span><button id="tk" hidden>Tukar kata laluan</button><button id="masuk" hidden>Keluar</button><button id="ins" class="main" hidden>Pasang apps</button><button id="re" hidden>Sambung semula</button><button id="con" class="main">Pilih fail Excel</button><input type="file" id="file" accept=".xlsx,.xls,.csv" hidden></div>
@@ -54,7 +54,7 @@ dl{margin:14px 0 0}dl div{padding:9px 0;border-top:1px solid var(--line)}dt{colo
 <form class="row" id="fm"><input type="text" id="kod" placeholder="Taip nama, kod atau lokasi" aria-label="Nama atau kod ubat" autocomplete="off"><button>Cari</button></form>
 <p id="msg" role="alert"></p></div>
 <div id="res" aria-live="polite"></div></section>
-<section id="p2" hidden><div class="np"><div class="row"><select id="lj" aria-label="Jenis label"><option value="k">Label kotak</option><option value="u">Label ubat</option></select><label class="nl kk">Rak <input class="nom" type="number" id="n1" min="1" max="50" value="2"></label><label class="nl kk">Tingkat <input class="nom" type="number" id="n2" min="1" max="20" value="4"></label><label class="nl kk">Kotak setingkat <input class="nom" type="number" id="n3" min="1" max="50" value="5"></label><input type="text" id="lq" placeholder="Cari nama atau kod" aria-label="Cari label" autocomplete="off"><select id="lk" aria-label="Kategori"></select><button id="pr" class="main">Cetak label ini</button></div><p id="cnt"></p></div><div id="grid"></div><button id="lagi" class="np">Papar lagi</button></section>
+<section id="p2" hidden><div class="np"><div class="row"><input type="text" id="lq" placeholder="Cari nama atau kod" aria-label="Cari label" autocomplete="off"><select id="lk" aria-label="Kategori"></select><button id="pr" class="main">Cetak label ini</button></div><p id="cnt"></p></div><div id="grid"></div><button id="lagi" class="np">Papar lagi</button></section>
 <section id="p4" hidden></section>
 <section id="p5" hidden><form id="tf" class="np"><h2>Tambah ubat baharu</h2><p>Ubat disimpan terus dalam Google Sheets, kemudian label QR disediakan.</p>
 <label>Nama ubat <input id="an" maxlength="120" required autocomplete="off" autocapitalize="characters"></label>
@@ -12640,7 +12640,7 @@ async function gambarQR(u){const q=qrUntuk.kod(u.kod),n=q.getModuleCount(),c=doc
   if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch{}return}
   const a=el('a');a.href=URL.createObjectURL(b);a.download=nama;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}
 function fromLink(){let k='';try{k=decodeURIComponent(location.hash.slice(1)).trim()}catch{}if(!k)return;tab(1);
-  if(data.length)show(k);else{shown=k;$('res').replaceChildren(el('h2','','Memuatkan maklumat ubat'))}toRes()}
+  if(data.length||LOK.test(kemasLok(k)))scan(k);else{shown=k;$('res').replaceChildren(el('h2','','Memuatkan maklumat ubat'))}toRes()}
 function toRes(){if(matchMedia('(max-width:760px)').matches)$('res').scrollIntoView({block:'start'})}
 const jam=()=>new Date().toLocaleTimeString('en-GB');
 async function readFile(f,live){const r=parse(await f.arrayBuffer());
@@ -12706,6 +12706,8 @@ function barisUbat(u,l){const w=warna(l.exp),d=el('div','lot '+w.c),b=el('button
 function show(k){shown=k;const b=$('res'),u=data.find(x=>norm(x.kod)===norm(k));if(u)return showUbat(u,b);
   const c=kemasLok(k);if(LOK.test(c)||data.some(x=>x.lot.some(l=>l.lok===c)))return showKotak(c,b);
   b.replaceChildren(el('h2','','Ubat tidak dijumpai'),el('p','',data.length?`Kod "${k}" tiada dalam senarai ubat. Semak label QR atau tambah kod ini dalam ${WEB?'Google Sheets':'Excel'}.`:WEB?'Maklumat ubat belum dapat dibaca. Semak internet dan muat semula halaman ini.':'Belum ada maklumat ubat. Pilih fail Excel dahulu.'));return false}
+function scan(k){if(!LOK.test(kemasLok(k)))return show(k);
+  shown=null;$('res').replaceChildren(el('h2','','Ini bukan QR ubat'),el('p','','Scan label QR pada ubat. Untuk lihat isi satu lokasi, taip kodnya, contohnya R1-S2-B3.'));return false}
 function showKotak(c,b){b.replaceChildren(el('h2','',namaLok(c)),el('p','kod',c));
   const m=data.flatMap(u=>u.lot.filter(l=>l.lok===c).map(l=>({u,l}))).sort((x,y)=>ikutLuput(x.l,y.l));
   if(WEB)simpanLS('lok6',LOK.test(c)?c:null);
@@ -12763,12 +12765,12 @@ $('cb').onclick=async()=>{if(stream)return stop();if(opening)return;opening=true
   opening=false};
 function tick(v,s){if(stream!==s)return;
   if(v.videoWidth&&!$('p1').hidden){const c=decode(v,v.videoWidth,v.videoHeight,800),n=Date.now();
-    if(c){if(c!==last||n-lastAt>3000){beep(show(c));toRes()}last=c;lastAt=n}}
+    if(c){if(c!==last||n-lastAt>3000){beep(scan(c));toRes()}last=c;lastAt=n}}
   setTimeout(()=>tick(v,s),150)}
 $('ph').onclick=()=>$('img').click();
 $('img').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;$('msg').textContent='';
   try{const b=await createImageBitmap(f);let c;for(const m of[1000,1800,500])if(c=decode(b,b.width,b.height,m))break;
-    if(c){show(c);toRes()}else $('msg').textContent='Tiada kod QR dijumpai dalam gambar. Cuba gambar yang lebih dekat dan jelas.'}
+    if(c){scan(c);toRes()}else $('msg').textContent='Tiada kod QR dijumpai dalam gambar. Cuba gambar yang lebih dekat dan jelas.'}
   catch{$('msg').textContent='Gambar tidak dapat dibuka.'}};
 
 /* ---------- Label QR ---------- */
@@ -12776,22 +12778,16 @@ qrcode.stringToBytes=s=>[...new TextEncoder().encode(s)];
 const qrUntuk=k=>{const q=qrUntuk.kod(k),d=el('div','lab');d.innerHTML=q.createSvgTag({cellSize:4,margin:16,scalable:true});return d};
 qrUntuk.kod=k=>{const q=qrcode(0,'M');q.addData(WEB?location.origin+location.pathname+'#'+encodeURIComponent(k):k);q.make();return q};
 const satuLabel=u=>{const d=qrUntuk(u.kod);d.append(el('b','',u.nama),el('span','',u.kod));return d};
-function kotakSemua(){const n=i=>Math.max(1,Math.min(+$(i).max,Math.floor(+$(i).value)||1)),S=new Set();
-  for(let a=1;a<=n('n1');a++)for(let b=1;b<=n('n2');b++)for(let c=1;c<=n('n3');c++)S.add(`R${a}-S${b}-B${c}`);
-  for(const u of data)for(const l of u.lot)if(l.lok)S.add(l.lok);
-  return[...S].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}))}
-function labelKotak(c){const d=qrUntuk(c),K=[...new Set(data.filter(u=>u.lot.some(l=>l.lok===c)).map(u=>u.kat).filter(Boolean))];
-  d.append(el('b','',c),el('div','',namaLok(c)));if(K.length)d.append(el('div','',K.join(', ')));return d}
 let had=60;
 function labels(){ // hanya dilukis apabila tab Label QR dibuka
   if($('p2').hidden)return;
   const K=[...new Set(data.map(u=>u.kat).filter(Boolean))],p=$('lk').value;
   $('lk').replaceChildren(new Option('Semua kategori',''),...K.map(k=>new Option(k,k)));$('lk').value=K.includes(p)?p:'';lukis()}
-function lukis(semua){const kot=$('lj').value==='k';$('lq').hidden=kot;$('lk').hidden=kot||$('lk').options.length<2;for(const x of document.querySelectorAll('.kk'))x.hidden=!kot;$('grid').className=kot?'kotak':'';
-  const m=kot?kotakSemua():padan($('lq').value,$('lk').value),n=semua?m.length:Math.min(had,m.length);
-  $('cnt').textContent=`${m.length} label dipilih. ${n<m.length?`${n} dipaparkan, semua ${m.length} akan dicetak.`:''}`;
-  $('lagi').hidden=n>=m.length;$('pr').disabled=!m.length;$('grid').replaceChildren(...m.slice(0,n).map(kot?labelKotak:satuLabel))}
-$('lj').onchange=$('n1').oninput=$('n2').oninput=$('n3').oninput=$('lq').oninput=$('lk').onchange=()=>{had=60;lukis()};$('lagi').onclick=()=>{had+=120;lukis()};
+function lukis(semua){$('lk').hidden=$('lk').options.length<2;
+  const m=padan($('lq').value,$('lk').value),n=semua?m.length:Math.min(had,m.length);
+  $('cnt').textContent=`Satu label QR untuk satu ubat. ${m.length} label dipilih. ${n<m.length?`${n} dipaparkan, semua ${m.length} akan dicetak.`:''}`;
+  $('lagi').hidden=n>=m.length;$('pr').disabled=!m.length;$('grid').replaceChildren(...m.slice(0,n).map(satuLabel))}
+$('lq').oninput=$('lk').onchange=()=>{had=60;lukis()};$('lagi').onclick=()=>{had+=120;lukis()};
 $('pr').onclick=()=>{lukis(true);print()};addEventListener('afterprint',()=>lukis());
 function tab(n){for(const i of[1,2,4,5]){$('p'+i).hidden=n!==i;$('t'+i).setAttribute('aria-selected',n===i)}}
 $('t4').onclick=()=>{tab(4);pantau()};

@@ -1,6 +1,6 @@
 // Simpan halaman supaya apps boleh dibuka tanpa internet.
 // Versi internet diutamakan. Senarai ubat tidak disimpan di sini: halaman sendiri menyimpan maklumat terakhir.
-const SIMPANAN = 'qr-ubat-7';
+const SIMPANAN = 'qr-ubat-8';
 const FAIL = ['./', 'manifest.webmanifest', 'ikon-192.png', 'ikon-512.png', 'ikon-180.png'];
 
 self.addEventListener('install', e => {
